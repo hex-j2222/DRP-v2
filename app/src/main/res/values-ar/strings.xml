@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">هيكس RDP</string>
+
+    <!-- الرئيسية -->
+    <string name="no_connections">لا توجد اتصالات بعد</string>
+    <string name="add_first_connection">أطلق أول جلسة اتصال عن بُعد إلى الفضاء الرقمي</string>
+    <string name="add_connection">إضافة اتصال</string>
+    <string name="connect">اتصال</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+
+    <!-- نموذج الاتصال -->
+    <string name="new_connection">اتصال جديد</string>
+    <string name="edit_profile">تعديل الملف</string>
+    <string name="connection_name">اسم الاتصال</string>
+    <string name="host_ip">المضيف / عنوان IP</string>
+    <string name="port">المنفذ</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="password">كلمة المرور</string>
+    <string name="domain_optional">النطاق (اختياري)</string>
+    <string name="use_nla">استخدام مصادقة NLA</string>
+    <string name="protocol">البروتوكول</string>
+    <string name="protocol_locked_hint">لا يمكن تغيير البروتوكول بعد الإنشاء — أنشئ ملفاً جديداً بدلاً من ذلك.</string>
+    <string name="domain">النطاق (اختياري)</string>
+    <string name="vnc_password">كلمة مرور VNC</string>
+    <string name="vnc_view_only">عرض فقط (تعطيل الإدخال)</string>
+    <string name="rd_gateway">بوابة RD</string>
+    <string name="use_rd_gateway">الاتصال عبر بوابة RD</string>
+    <string name="gateway_host">مضيف البوابة / IP</string>
+    <string name="gateway_port">منفذ البوابة</string>
+    <string name="gateway_username">اسم مستخدم البوابة</string>
+    <string name="gateway_password">كلمة مرور البوابة</string>
+    <string name="gateway_domain">نطاق البوابة (اختياري)</string>
+    <string name="ssh_authentication">مصادقة SSH</string>
+    <string name="ssh_auth_password">كلمة المرور</string>
+    <string name="ssh_auth_key">المفتاح الخاص</string>
+    <string name="ssh_private_key">المفتاح الخاص (PEM)</string>
+    <string name="ssh_key_passphrase">عبارة مرور المفتاح (اختياري)</string>
+    <string name="resolution">دقة الشاشة</string>
+    <string name="resolution_auto">تلقائي (مطابقة الجهاز)</string>
+    <string name="resolution_custom">مخصص…</string>
+    <string name="width">العرض</string>
+    <string name="height">الارتفاع</string>
+
+    <!-- الحذف -->
+    <string name="delete_confirm_title">حذف الاتصال</string>
+    <string name="delete_confirm_message">حذف \"%s\"؟ لا يمكن التراجع عن هذا الإجراء.</string>
+
+    <!-- الاشتراك -->
+    <string name="welcome_title">مرحباً بك في هيكس RDP</string>
+    <string name="welcome_message">انضم إلى قناة التيليغرام للحصول على آخر التحديثات والنصائح والدعم من مجتمع المطورين.</string>
+    <string name="subscribe_title">ابقَ على التواصل</string>
+    <string name="subscribe_message">احصل على أحدث التحديثات والمميزات والدعم بالانضمام إلى قناة التيليغرام.</string>
+    <string name="join_channel">انضم إلى قناة التيليغرام</string>
+    <string name="later">لاحقاً</string>
+
+    <!-- الشبكة -->
+    <string name="poor_network_warning">إشارة ضعيفة — التبديل إلى وضع النطاق الترددي المنخفض</string>
+
+    <!-- الإعدادات -->
+    <string name="settings">الإعدادات</string>
+    <string name="appearance">المظهر</string>
+    <string name="dark_mode">الوضع الليلي</string>
+    <string name="dark">ليلي</string>
+    <string name="light">نهاري</string>
+    <string name="theme">ثيم الألوان</string>
+    <string name="theme_space">الفضاء العميق</string>
+    <string name="theme_nebula">السديم</string>
+    <string name="theme_aurora">الشفق القطبي</string>
+    <string name="language">اللغة</string>
+    <string name="lang_system">افتراضي النظام</string>
+
+    <!-- المؤشر -->
+    <string name="cursor_input">المؤشر والإدخال</string>
+    <string name="cursor_style">شكل المؤشر</string>
+    <string name="cursor_default">سهم الفضاء</string>
+    <string name="cursor_crosshair">شبكة HUD</string>
+    <string name="cursor_dot">نقطة بلازما</string>
+    <string name="cursor_circle">حلقة مدارية</string>
+    <string name="cursor_size">حجم المؤشر</string>
+    <string name="touchpad_sensitivity">حساسية لوحة اللمس</string>
+    <string name="haptic_feedback">الاهتزاز</string>
+    <string name="sound_effects">المؤثرات الصوتية</string>
+    <string name="sound_effects_desc">أصوات المجرة عند النقر والتبديل والاتصال</string>
+
+    <!-- الاتصال -->
+    <string name="connection">الاتصال</string>
+    <string name="auto_reconnect">إعادة الاتصال التلقائية</string>
+    <string name="compression_quality">جودة ضغط الإطارات</string>
+    <string name="default_resolution">دقة الشاشة الافتراضية</string>
+    <string name="run_in_background">إبقاء الجلسة في الخلفية</string>
+    <string name="run_in_background_desc">يبقى متصلاً عند التبديل بين التطبيقات أو قفل الشاشة</string>
+
+    <!-- التحكم في الجلسة -->
+    <string name="session_controls">التحكم في الجلسة</string>
+    <string name="show_toolbar_by_default">إظهار شريط الأدوات افتراضياً</string>
+    <string name="show_extra_keys_by_default">إظهار شريط اختصارات لوحة المفاتيح</string>
+
+    <!-- المطور -->
+    <string name="developer">المطور</string>
+    <string name="developer_telegram">GoToHEX — اضغط لفتح التيليغرام</string>
+    <string name="developer_youtube">@dev-hex404 — اضغط لفتح يوتيوب</string>
+    <string name="about">حول التطبيق</string>
+    <string name="by_developer">بواسطة GoToHEX</string>
+
+    <!-- الجلسة في الخلفية -->
+    <string name="background_session_channel">الجلسات النشطة</string>
+    <string name="background_session_title">جلسة HexRDP نشطة</string>
+    <string name="background_session_text">متصل بـ %1$s — اضغط للعودة</string>
+
+    <!-- شاشة الجلسة -->
+    <string name="connecting_to">جارٍ الاتصال بـ %1$s…</string>
+    <string name="session_disconnected">انتهت الجلسة</string>
+    <string name="reconnect">إعادة الاتصال</string>
+    <string name="close">إغلاق</string>
+    <string name="session_error">خطأ في الاتصال</string>
+    <string name="keyboard">لوحة المفاتيح</string>
+    <string name="extra_keys">مفاتيح إضافية</string>
+    <string name="disconnect">قطع الاتصال</string>
+    <string name="take_screenshot">لقطة شاشة</string>
+    <string name="ctrl">Ctrl</string>
+    <string name="alt">Alt</string>
+    <string name="esc">Esc</string>
+    <string name="tab">Tab</string>
+    <string name="win">Win</string>
+    <string name="fn">Fn</string>
+    <string name="delete_key">Del</string>
+    <string name="page_up">PgUp</string>
+    <string name="page_down">PgDn</string>
+    <string name="home_key">Home</string>
+    <string name="end_key">End</string>
+    <string name="initializing">جارٍ تهيئة محرك الانتقال…</string>
+    <string name="warp_connected">تم الاتصال بنجاح</string>
+</resources>
